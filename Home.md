@@ -1,7 +1,7 @@
 Welcome to the Dankmemerautofarmer wiki!
 
 --Update plans--
-Auto updater
+* Auto updater
 
 ___LINKS___
 Youtube - https://www.youtube.com/channel/UCfsTln3tTLoTOE4yHbHgTZQ?view_as=subscriber
